@@ -30,62 +30,65 @@
 </head>
 
 <body>
-    <header>
-        <nav>
-            <ul>
-                <li><a href="index.html">ínicio</a></li>
-                <li><a href="./cadastro.html">cadastro</a></li>
-                <li><a href="projetos.html">projetos</a></li>
-            </ul>
-        </nav>
-    </header>
+<header class="cabecalho">
+    <h1>Projetos</h1>
 
-    <main>
-
-        <section>
-            <p>Aqui estão alguns dos nossos projetos sociais, feitos em outros lugares</p> 
-            
-            <div class="card-santa-maria">
-                <img src="../img/santa-maria-1920.jpg" alt="Ajudando na enchente de santa Maria" class="card-enchente">
-
-                <div class="conteudo">
-                    <h2 class="Voluntariado">Projeto social em Santa Maria </h2>
-                    <p class="paragrafo-card">
-                        Este é o projeto que nós tivemos em Santa Maria nas enchentes de lá
-                    </p>
-                </div>
+    <nav>
+        <div class="mobile-menu">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+        
+        <ul class="menu">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="./cadastro.html">Cadastro</a></li>
+            <li><a href="projetos.html">Projetos</a></li>
+        </ul>
+    
+    </nav>
+    
+    
+</header>
+    
+<section class="carrossel-container">
+    <div class="slides">
+        
+        <div class="slide ativo">
+            <img src="../img/santa-maria-1920.jpg" alt="Ajudando na enchente de Santa Maria" class="slide-imagem">
+            <div class="slide-caption">
+                <h2>Projeto social em Santa Maria</h2>
+                <p>Este é o projeto que nós tivemos em Santa Maria nas enchentes de lá.</p>
             </div>
+        </div>
 
-
-            <div class="card2">
-                <img src="../img/porto-alegre-800.jpg" alt="Ajudando em porto alegre" class="card-enchente">
-
-                <div class="conteudo">
-                    <h2 class="Voluntariado">Projeto social em Porto Alegre </h2>
-                    <p class="paragrafo-card">
-                        Este é o projeto que nós tivemos em porto alegre ajudando as famílias
-                    </p>
-                </div>
+        <div class="slide">
+            <img src="../img/porto-alegre-800.jpg" alt="Ajudando em Porto Alegre" class="slide-imagem">
+            <div class="slide-caption">
+                <h2>Projeto social em Porto Alegre</h2>
+                <p>Este é o projeto que nós tivemos em Porto Alegre ajudando as famílias.</p>
             </div>
+        </div>
 
-
-            <div class="card-canoas">
-                <img src="../img/canoas-300.jpg" alt="Voluntarios recolhendo o lixo após enchente em  canoas"
-                    class="card-enchente">
-
-                <div class="card-content">
-                    <h2 class="voluntariado">Projeto social em Canoas </h2>
-                    <p class="paragrafo-card">
-                        Este é o projeto que nós tivemos em Canoas ajudando as famílias de lá
-                    </p>
-                </div>
+        <div class="slide">
+            <img src="../img/canoas-300.jpg" alt="Voluntários recolhendo o lixo após enchente em Canoas" class="slide-imagem">
+            <div class="slide-caption">
+                <h2>Projeto social em Canoas</h2>
+                <p>Este é o projeto que nós tivemos em Canoas ajudando as famílias de lá.</p>
             </div>
-            
-        </section>
+        </div>
+        
+    </div>
 
+    <button class="prev" aria-label="Anterior">&#10094;</button>
+    <button class="next" aria-label="Próximo">&#10095;</button>
 
-    </main>
-
+    <div class="dots-container">
+        <span class="dot ativo"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+    </div>
+</section>
 
     <footer class="footer">
         <div class="footer-content">
@@ -126,6 +129,7 @@
             <p>Copyright © 2025 **Águas Desaparecidas**. Todos os direitos reservados.</p>
         </div>
     </footer>
+    <script src="script.js/script.js"></script>
 </body>
 
 </html>

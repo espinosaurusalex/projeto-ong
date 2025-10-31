@@ -25,21 +25,35 @@
 </head>
 
 <body>
-    <header>
-        <nav>
-            <ul>
-                <li><a href="./index.html">ínicio</a></li>
-                <li><a href="./cadastro.html">cadastro</a></li>
-                <li><a href="projetos.html">projetos</a></li>
-            </ul>
-        </nav>
-    </header>
-    <h1>Gostaria de nos ajudar fazendo parte da nossa equipe ou doando algum valor?   Por favor preencha nosso cadastro no formulário Abaixo
-        entraremos em contato. 
-    </h1>
-    <p>Preencha nosso cadastro para fazer parte do voluntariado e caso queira doar também. </p>
 
-    <form action="submite" method="post">
+    
+   <header class="cabecalho">
+    <h1>Cadastro</h1>
+
+    <nav>
+        <div class="mobile-menu">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+        
+        <ul class="menu">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="./cadastro.html">Cadastro</a></li>
+            <li><a href="projetos.html">Projetos</a></li>
+        </ul>
+    
+    </nav>
+    
+</header>
+    <div class="texto-form">
+        <h1>Gostaria de nos ajudar fazendo parte da nossa equipe ou doando algum valor?   Por favor preencha nosso cadastro no formulário Abaixo
+            entraremos em contato.
+        </h1>
+        <p>Preencha nosso cadastro para fazer parte do voluntariado e caso queira doar também. </p>
+    </div>
+
+    <form action="submite" method="post" class="formulario">
         <label for="nome">Nome</label>
         <input type="text" id="nome" name="nome" required minlength="3" maxlength="50">
         <br>
@@ -80,15 +94,18 @@
         <label for="estado">Estado:</label>
         <input type="text" id="estado" name="estado" required maxlength="2">
 
-        <button type="submit">Enviar para se tornar um voluntário</button>
+        <button type="submit">Enviar para se tornar um voluntário, ou para doar qualquer valor. 
+            ATENÇÃO: NOSSA EQUIPE ENTRARÁ EM CONTATO com os dados que você nos enviou
+        </button>
 
     </form>
 
     <div>
-        <h2>Obrigado por querer fazer parte da nossa equipe, nós agradecemos imensamente sua colaboração</h2>
-        <img src="../img/voluntariado-800.jpg" alt="Nosso voluntariado de algumas partes do mundo ">
+        
+        <img src="../img/voluntariado-800.jpg" alt="Nosso voluntariado de algumas partes do mundo " class="Voluntarios">
     </div>
 
+    <h2 class="texto-agradecimento">Obrigado por querer fazer parte da nossa equipe, nós agradecemos imensamente sua colaboração, ou por querer doar um valor  </h2>
 <footer class="footer">
     <div class="footer-content">
 
@@ -128,6 +145,8 @@
         <p>Copyright © 2025 **Águas Desaparecidas**. Todos os direitos reservados.</p>
     </div>
 </footer>
+
+<script src="script.js/script.js"></script>
 </body>
 
 </html>
